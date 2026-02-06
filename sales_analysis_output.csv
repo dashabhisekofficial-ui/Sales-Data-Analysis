@@ -1,0 +1,6 @@
+Order_ID,Product,Category,Quantity,Price,Date,Total_Sales
+101,Laptop,Electronics,2,55000,2024-01-10,110000
+102,Mobile,Electronics,3,20000,2024-01-12,60000
+103,Chair,Furniture,4,3500,2024-01-15,14000
+104,Table,Furniture,1,8000,2024-02-02,8000
+105,Headphones,Electronics,5,1500,2024-02-05,7500
